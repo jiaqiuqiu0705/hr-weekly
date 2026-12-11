@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR 行业动态周报 · 2026 年第 50 期（12月7日至12月11日）</title>
+<style>
+  @page { size: A4; margin: 12mm 12mm; }
+
+  :root {
+    --red:      #E60012;
+    --red-bg:   #FDEAE9;
+    --red-line: #EF8D8B;
+    --blue:     #005BAC;
+    --blue-2:   #00A0E9;
+    --ink:      #231815;
+    --gray:     #756B6C;
+    --gray-line:#D2D3D5;
+    --gray-band:#C9C9CB;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { margin: 0; padding: 0; background: #FFFFFF; }
+
+  body {
+    color: var(--ink);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 10pt;
+    line-height: 1.6;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sheet {
+    max-width: 190mm;
+    margin: 0 auto;
+    padding: 10mm 12mm 8mm;
+    background: #FFFFFF;
+  }
+
+  .topbar { height: 4px; background: var(--red); border-radius: 2px; }
+
+  header.masthead { padding: 14px 0 10px; border-bottom: 1px solid var(--gray-line); }
+
+  .kicker {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  }
+  .kicker .brand {
+    font-weight: 700; font-size: 9.5pt; letter-spacing: .18em; color: var(--gray);
+  }
+  .kicker .badges { display: flex; gap: 6px; }
+  .badge {
+    font-size: 8pt; padding: 2px 8px; border-radius: 10px;
+    background: var(--red-bg); border: 1px solid var(--red-line); color: var(--red);
+    white-space: nowrap;
+  }
+
+  h1 {
+    margin: 10px 0 4px;
+    font-family: "汉仪大宋", "STZhongsong", "Songti SC", "SimSun", serif;
+    font-size: 24pt; line-height: 1.25; color: var(--ink); font-weight: 400;
+  }
+  h1 .no { color: var(--red); }
+
+  .issue {
+    font-size: 9pt; color: var(--gray); margin: 0 0 6px;
+  }
+
+  .meta {
+    display: flex; flex-wrap: wrap; gap: 8px 18px;
+    font-size: 8.5pt; color: var(--gray);
+    background: #FFFFFF; border: 1px solid var(--gray-line); border-radius: 6px;
+    padding: 7px 12px; margin-top: 10px;
+  }
+  .meta b { color: var(--ink); font-weight: 600; }
+
+  .lead {
+    margin: 14px 0 0; padding: 10px 14px;
+    border-left: 4px solid var(--red); background: var(--red-bg); border-radius: 0 6px 6px 0;
+    font-size: 10.5pt; line-height: 1.7;
+  }
+  .lead b { color: var(--red); }
+
+  section { margin-top: 22px; }
+
+  .sec-head {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 12px;
+  }
+  .sec-no {
+    width: 26px; height: 26px; border-radius: 6px; flex: none;
+    background: var(--blue); color: #FFFFFF;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12pt; font-weight: 700;
+  }
+  .sec-title {
+    font-family: "汉仪大宋", "STZhongsong", "Songti SC", serif;
+    font-size: 14.5pt; color: var(--ink);
+  }
+  .sec-head .rule { flex: 1; height: 1px; background: var(--gray-line); }
+  .sec-count { font-size: 8.5pt; color: var(--gray); white-space: nowrap; }
+
+  .headline {
+    border: 1px solid var(--red-line); border-top: 4px solid var(--red);
+    background: var(--red-bg); border-radius: 8px;
+    padding: 14px 16px 12px;
+  }
+  .headline .tags { display: flex; gap: 6px; margin-bottom: 8px; }
+  .headline h2 {
+    margin: 0 0 8px; font-size: 13.5pt; line-height: 1.4; color: var(--ink);
+  }
+  .headline p { margin: 0 0 8px; font-size: 10pt; }
+  .sig { margin: 10px 0 4px; padding: 0; list-style: none; }
+  .sig li {
+    display: flex; gap: 8px; padding: 5px 0; font-size: 9.5pt;
+  }
+  .sig .n {
+    flex: none; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--red); color: #FFFFFF; font-size: 8.5pt;
+    display: flex; align-items: center; justify-content: center; margin-top: 2px;
+  }
+
+  .item {
+    border: 1px solid var(--gray-line); border-radius: 8px;
+    padding: 11px 14px 9px; margin-bottom: 10px; background: #FFFFFF;
+  }
+  .item.high { border-left: 3px solid var(--red); }
+  .item h3 { margin: 0 0 5px; font-size: 10.5pt; line-height: 1.55; }
+  .item h3 b { color: var(--blue); }
+  .item p { margin: 0 0 6px; font-size: 9.5pt; color: var(--ink); }
+  .item .src {
+    font-size: 8pt; color: var(--gray); border-top: 1px dashed var(--gray-line);
+    padding-top: 5px;
+  }
+  .item .src a { color: var(--blue); text-decoration: none; border-bottom: 1px dotted var(--blue-2); }
+  .item .flag { color: var(--red); font-weight: 600; }
+
+  table.map {
+    width: 100%; border-collapse: collapse; font-size: 9pt; background: #FFFFFF;
+  }
+  table.map th {
+    background: var(--blue); color: #FFFFFF; font-weight: 600;
+    padding: 7px 10px; text-align: left; border: 1px solid var(--blue);
+  }
+  table.map td {
+    padding: 7px 10px; border: 1px solid var(--gray-line); vertical-align: top;
+  }
+
+  footer.notes {
+    margin-top: 24px; padding-top: 10px; border-top: 2px solid var(--gray-band);
+    font-size: 8.5pt; color: var(--gray); line-height: 1.7;
+  }
+  footer.notes b { color: var(--ink); }
+  footer.notes a { color: var(--blue); }
+
+  @media print {
+    body { font-size: 9.5pt; }
+    .sheet { max-width: none; padding: 0; }
+    .item, .headline, section { break-inside: avoid; }
+    a { color: var(--blue); }
+  }
+  @media screen and (max-width: 720px) {
+    .sheet { padding: 6mm 5mm; }
+    h1 { font-size: 20pt; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="topbar"></div>
+
+  <header class="masthead">
+    <div class="kicker">
+      <span class="brand">HR 行业观察 · 每周精选</span>
+      <span class="badges">
+        <span class="badge">每周精选</span>
+        <span class="badge">AI 辅助编制</span>
+      </span>
+    </div>
+    <h1>HR 行业动态周报 <span class="no">·</span> 2026 年第 50 期</h1>
+    <p class="issue">2026年12月7日 至 12月11日</p>
+    <div class="meta">
+      <span>数据来源 <b>公开行业信源</b></span>
+      <span>监测窗口 <b>12月4日 至 12月11日</b></span>
+      <span>精选 <b>20 条</b>，收录 <b>17 个条目</b></span>
+    </div>
+    <div class="lead">
+      <b>本周一句话：</b>行业最大的事——HR共享服务首个国家标准正式发布；其余动静集中在两处，政策端为就业兜底，实践端用AI重排组织阵型。
+    </div>
+  </header>
+
+  <section>
+    <div class="sec-head">
+      <div class="sec-no" style="background: var(--red);">头</div>
+      <div class="sec-title">本周头条</div>
+      <div class="rule"></div>
+      <div class="sec-count"><span class="badge">行业级事件</span></div>
+    </div>
+
+    <div class="headline">
+      <div class="tags">
+        <span class="badge">国家标准</span>
+        <span class="badge">GB/T 48764-2026</span>
+      </div>
+      <h2>中国石化集团共享服务公司牵头制定《共享经济 企业人力资源共享服务指南》正式发布</h2>
+      <p>《共享经济 企业人力资源共享服务指南》（GB/T 48764-2026）近日获国家标准化管理委员会正式发布（据标准信息平台检索，见国家标准公告2026年第52号），由中国石化集团共享服务公司牵头制定。标准规范平台建设、服务管控、质量监督、数据安全与风险处置等环节，为企业人力资源集约化运营和共享平台建设提供指引。</p>
+      <ul class="sig">
+        <li><span class="n">1</span><span><b>参照系</b>——共享服务运营与平台建设有了国家级指引。</span></li>
+        <li><span class="n">2</span><span><b>自查标尺</b>——共享服务中心可对照平台建设、服务管控、质量监督、数据安全、风险处置逐项对标。</span></li>
+        <li><span class="n">3</span><span><b>行业信号</b>——国标出台，标志HR共享服务从企业实践走向行业标准。</span></li>
+      </ul>
+      <p class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MzU1MzQ5NzE2NQ==&mid=2247534939&idx=1&sn=49e1d816a2e87d9e7e7959c564c2e272&chksm=fa191614a11790830a1cd3bc8f8e685013b62910d8f0c708c9e3021527b2e0fade6bc9d23859&scene=126&sessionid=1796864521#rd">中国石化共享服务南京分公司</a> · 另见<a href="https://www.hnbzw.com/Standard/StdDetail.aspx?ekdHR4nH7qris4a5PXrOp5alRCG6KXPP">标准信息平台</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="sec-no">壹</div>
+      <div class="sec-title">政策动向</div>
+      <div class="rule"></div>
+      <div class="sec-count">3 条</div>
+    </div>
+
+    <div class="item">
+      <h3><b>中央经济工作会议部署2027年经济工作，就业优先与AI就业影响监测并提。</b></h3>
+      <p>会议提出扩大就业容量、优化就业结构，加强人工智能就业影响监测和应对，做好高校毕业生、农民工等重点群体就业保障及新就业群体权益保障。</p>
+      <div class="src">原文：<a href="https://rsj.sh.gov.cn/tgwyrsb_17088/20261211/t0035_1445178.html">上海市人社局</a> · 中新财经</div>
+    </div>
+
+    <div class="item">
+      <h3><b>人社部等16部门印发通知，开展服务业发展促就业行动。</b></h3>
+      <p>通知聚焦科技服务、现代流通、软件和信息服务、金融服务等六大领域培育生产性服务业岗位，围绕居民服务、养老托育、健康服务、文旅体服务稳定和扩大生活性服务业就业规模。</p>
+      <div class="src">原文：<a href="https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261208_602689.html">人社部要闻</a></div>
+    </div>
+
+    <div class="item high">
+      <h3><b>长期护理保险加快全国落地，2028年底基本实现全覆盖。</b></h3>
+      <p>社保"第六险"覆盖用人单位及其职工、退休人员、灵活就业人员和未就业城乡居民，多数地区费率控制在0.3%（各地存在差异），起步阶段重点保障重度失能人员，全国统一目录纳入36项长期护理服务。<span class="flag">口径提示：</span>新增险种落地将直接增加企业社保办理事项。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MjM5NDM1NzcwMA==&mid=2651339499&idx=1&sn=b809099867c285adca5efbc3c12f8440&chksm=bccc9ff877943b05c3ceb22fe30dec5aea2137df84af3b7e3bddd1e63b54578ebbd05bdb43f1&scene=126&sessionid=1796959090#rd">人力资源杂志</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="sec-no">贰</div>
+      <div class="sec-title">央企与同业实践</div>
+      <div class="rule"></div>
+      <div class="sec-count">4 条</div>
+    </div>
+
+    <div class="item high">
+      <h3><b>东风人事共享把AI"打磨"进入职流程。</b></h3>
+      <p>通过招聘与入职系统数据联动实现员工信息自动带入和资料复用，入职填报信息减少一半以上，流程时长缩短50%，资料重复提交率减少30%以上；首批将在人事共享入职系统上线AI审核智能体，并在3家试点单位推进PC端预入职AI智能体。其路径印证了"从系统联动切入、再上智能体"的渐进次序，对同类共享中心的流程AI化有参照价值。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=Mzg3MTY0Nzc1MA==&mid=2247643945&idx=6&sn=1e9dc68bbdeda88dc94dd721130b8acd&chksm=cfe05de456b2ba0d668fe6f836cf8ff1ba9d48b046ccea4dda3e94d014cda09d327f4be52f97&scene=126&sessionid=1796913129#rd">东风人事共享</a></div>
+    </div>
+
+    <div class="item">
+      <h3><b>航天二院按人才类别差异化设计AI培养路径。</b></h3>
+      <p>管理、科技、技能三类人才培训后AI应用率分别由25%、32%、20%提升至72%、78%、66%，采用"分层施教、分类侧重、训战结合"方式，在科研攻关、视觉检测等真实场景中开展训练。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MjM5Mjk2MDY2MA==&mid=2656745732&idx=1&sn=d59e0296e8f5731ddf3b5f78ebbd05bdb43f1&chksm=bc953698bc43b9ee005ea1383bf7308ad1a8ecd77bd1e815f48369462ee71586b78363024526&scene=126&sessionid=1796891904#rd">培训杂志</a></div>
+    </div>
+
+    <div class="item">
+      <h3><b>阳江核电"白海豚计划"三年迭代形成干部培养闭环。</b></h3>
+      <p>采用"4天集中培训+3个月课题攻坚+线上持续研学+常态化分享研讨"模式，三年间近40位参训干部实现岗位晋升，沉淀20余门实战微课和160余份一线管理案例。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MjM5Mjk2MDY2MA==&mid=2656745818&idx=1&sn=4f80eba41ed3cfb93d0b49658cce616b&chksm=bc0f267a43a8221a10b322a7dedff7341acad68725d756fcd114eeb861f809780d87aad14f46&scene=126&sessionid=1796891484#rd">培训杂志</a></div>
+    </div>
+
+    <div class="item">
+      <h3><b>联想在AI原生组织转型中嵌入组织教练机制。</b></h3>
+      <p>面向高级总监及以上高管每年全球开展5至6次EPW专项工作坊，以内部AI Coach平台和分层教练体系支持岗位化AI培训、团队协作及韧性建设。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MjM5NTQ3MjM4MQ==&mid=2649512067&idx=1&sn=055dab8a5a111865ad93300beaf08e01&chksm=bf45813513e3a303c5f0da6799167fcf39723448782d1551dd81559c693628a8422a0022a4b2&scene=126&sessionid=1796909529#rd">人力资源智享会HREC</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="sec-no">叁</div>
+      <div class="sec-title">数字化与厂商动态</div>
+      <div class="rule"></div>
+      <div class="sec-count">3 条</div>
+    </div>
+
+    <div class="item high">
+      <h3><b>字节跳动、阿里24小时内同步重排AI组织阵型。</b></h3>
+      <p>字节12月8日启动调整，梁汝波兼任大模型部门负责人，模型、算法与工程核心决策权集中至公司层面，由事业部制转向"底座集中、前线灵活"的职能化；阿里在ATH事业群下成立企业AI事业部，将千问办公、钉钉、Qoder和瓴羊四个团队整合其中。<span class="flag">解读：</span>AI时代的组织问题正在从"业务怎么用AI"变成"组织为AI怎么改"。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MzUxODMzNDIxOA==&mid=2247738300&idx=1&sn=36501013af4159a54be49c90b5874a92&chksm=f82462d73d1b7f1497196736e5a63212848829d70869540bceda91e86d922ea1227e8f136906&scene=126&sessionid=1796976133#rd">字节职能化·环球人力资源智库</a> · <a href="https://mp.weixin.qq.com/s?__biz=MjM5Mjk2MDY2MA==&mid=2656745964&idx=1&sn=c2043f3334dc13c2108d3f5a75de471e&chksm=bc4f7d342c5f9a755d5719b3694e1254b44716e4a716f6c1351c480a125786dce2b8a8f771f8&scene=126&sessionid=1796891484#rd">字节阿里同日调整·培训杂志</a></div>
+    </div>
+
+    <div class="item">
+      <h3><b>Stellantis联合Workday与埃森哲完成全球HR平台统一。</b></h3>
+      <p>14个品牌、39个国家、26万名员工纳入统一系统，历时两年，迁移整合50多个源系统数据，覆盖核心人力、招聘、人才、绩效和高级薪酬，并连接薪资、全球身份管理及100多个下游系统。大型集团人事系统集约化的实施参照。</p>
+      <div class="src">原文：<a href="https://newsroom.workday.com/2026-12-09-Stellantis-Transforms-Global-HR-with-Workday-and-Accenture">Workday Newsroom</a></div>
+    </div>
+
+    <div class="item">
+      <h3><b>SAP重构服务与支持组合，押注规模化AI采用。</b></h3>
+      <p>新服务覆盖129个标准AI代理和72个Joule Assistants，专业服务重组为6类转型旅程、28项新服务，超50项现有服务将于2027年1月退役。</p>
+      <div class="src">原文：<a href="https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/">SAP News</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="sec-no">肆</div>
+      <div class="sec-title">研究与观点</div>
+      <div class="rule"></div>
+      <div class="sec-count">5 条</div>
+    </div>
+
+    <div class="item">
+      <h3><b>Josh Bersin：AI没有消灭工作，只消灭了"第四类岗位"。</b></h3>
+      <p>基于美国1.71亿劳动者、832个岗位头衔的分析，将岗位分为人味型、人际型、AI增强型和可自动化型四类，HR等人际型岗位仍在扩张；建议重新盘点岗位类别、调整校招和资深员工配置，并推动明确生产率收益的分配机制。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MjM5NzI0NzIxMg==&mid=2650721593&idx=1&sn=b6027a3650f1a091e075bc823f029d5d&chksm=bf42b037c9a21c5e154fb2fe7c1bc1fbd78878bf51ef3eee8ee1e0e33e1534dfd69c8f069db6&scene=126&sessionid=1796891542#rd">HR实名俱乐部</a></div>
+    </div>
+
+    <div class="item">
+      <h3><b>世界经济论坛：2032年七分之一劳动者面临岗位替代风险。</b></h3>
+      <p>预计到2032年新增2.17亿个岗位、消失1.28亿个，净增8900万个；AI将影响79%的岗位，但新增岗位中仅40万个由AI贡献；每100个劳动者中64个需要重新培训。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MzU5ODkzNTM5NA==&mid=2247494114&idx=1&sn=bd16fbbc25a48831d79fbcb32b5c3eda&chksm=ff52c834f03cbd3118c5bc168e128d8847b2ce17ee71de7a37ea5e34b2d28b6fe2ca08914316&scene=126&sessionid=1796891597#rd">AIHR新天地</a></div>
+    </div>
+
+    <div class="item">
+      <h3><b>LSE《超越技术》报告：职场AI使用率升至74%。</b></h3>
+      <p>基于3001名专业员工调查，提出缓解AI追赶压力等四项领导力挑战（使用率2024年29%、2025年70%、目前74%）。</p>
+      <div class="src">原文：<a href="https://www.hrotoday.com/news/current-features/ai-changing-the-workplace/">HRO Today</a></div>
+    </div>
+
+    <div class="item">
+      <h3><b>AI转型成效的两种口径：先动编制还是先动流程。</b></h3>
+      <p>AIHR新天地主张先重构工作流、界定人机权责与复核机制，再调整编制和考核口径；援引星展银行以客户满意度、营收、生产率和风险规避衡量成效，中国电信已打造300余个AI应用、12类数字员工、今年以来降本提质增效超30亿元。穆胜同期复盘Meta"AI原生"组织：2026年5月约裁8000人、转岗约7000人、冻结约6000个岗位，约20%员工受影响，提效与治理反噬并存。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MzU5ODkzNTM5NA==&mid=2247494164&idx=1&sn=f8e3c9c7a4f1f9d1f17b889a7fe8cda3&chksm=fff9ec4e9a9e63dc19490f1a2548b668aa98c6790a3d3f6fb024c3b34cbc2728bc3a9e1a78d3&scene=126&sessionid=1796914008#rd">AIHR双口径·AIHR新天地</a> · <a href="https://mp.weixin.qq.com/s?__biz=MzkyMDY5ODg5NA==&mid=2247516678&idx=1&sn=27e0d8031717d2e1ac8e265385c412d2&chksm=c0760d4c3ff2937c378b462e544534bf0205026c5c36ae9d3be8660336cc5fda23cee241aef3&scene=126&sessionid=1796865439#rd">穆胜评Meta·穆胜咨询</a></div>
+    </div>
+
+    <div class="item">
+      <h3><b>智享会发布2026中国企业出海用工合规调研。</b></h3>
+      <p>215家已出海企业中76.75%仍处试水期或扩张期，60.47%尚未建立系统性用工规划；报告分析东南亚及南亚、欧洲和北美的合规关注点及EOR服务选型要点。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MjM5NTQ3MjM4MQ==&mid=2649512038&idx=2&sn=0cf150eb37fc47d0a57c755fc3636052&chksm=bf3d9a0c8d3cdf3f4e035319d61474ec16b51908b8bd6eedff1956b06c26e366976bde84a795&scene=126&sessionid=1796864550#rd">人力资源智享会HREC</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <div class="sec-no">五</div>
+      <div class="sec-title">从业启示</div>
+      <div class="rule"></div>
+      <div class="sec-count">动态 到 启示的映射</div>
+    </div>
+
+    <table class="map">
+      <tr><th style="width:32%">行业动态</th><th style="width:30%">启示</th><th>关注点</th></tr>
+      <tr><td>国标GB/T 48764-2026发布</td><td>共享服务运营有了国家级指引</td><td>平台建设、服务管控、质量监督、数据安全、风险处置可逐项对照自查</td></tr>
+      <tr><td>东风人事共享AI入职</td><td>高频事务流程的AI化路径</td><td>"系统联动先行、智能体跟进"的渐进次序</td></tr>
+      <tr><td>字节、阿里组织重排</td><td>AI时代的组织阵型命题</td><td>"底座集中、前线灵活"的职能化形态与权责重构</td></tr>
+      <tr><td>航天二院分层AI培训</td><td>AI人才培养的分层框架</td><td>分层施教、分类侧重、训战结合、真实场景训练</td></tr>
+      <tr><td>长护险2028年全覆盖</td><td>企业社保事项将增加</td><td>参保安排、待遇支付与系统支持的提前准备</td></tr>
+      <tr><td>WEF、Bersin岗位框架</td><td>岗位盘点的新方法论</td><td>四类岗位划分与再培训测算</td></tr>
+    </table>
+  </section>
+
+  <footer class="notes">
+    <p><b>本期口径说明</b></p>
+    <p>① 收录口径：本刊监测公开行业信源（监测窗口2026年12月4日至12月11日），精选20条，收录18条事件、编为17个条目；各条目为编辑摘要，事实以原文链接为准。</p>
+    <p>② 国标发布公告号（2026年第52号）来自<a href="https://www.hnbzw.com/Standard/StdDetail.aspx?ekdHR4nH7qris4a5PXrOp5alRCG6KXPP">标准信息平台检索</a>，正式引用以国家标准全文公开系统为准。</p>
+    <p>③ 本刊为AI辅助编制的个人行业观察，每周更新；内容不构成投资或决策建议。</p>
+  </footer>
+
+</div>
+</body>
+</html>
