@@ -4,7 +4,7 @@
              ② 文内"原文"外链点击转 _trackEvent 事件上报（先记后跳，捕获阶段）。
    隐私：百度统计仅采集匿名浏览行为，不涉及个人身份信息；统计复盘不进入公开内容。 */
 (function () {
-  var SITE_ID = ""; // TODO: 百度统计站点 ID（hm.baidu.com/hm.js? 后面那串，后台添加网站后获得）
+  var SITE_ID = "941a143b3ab3631e5e42c11772add1f7"; // 百度统计站点 ID
   // 文章标识须在脚本加载时捕获（点击发生时 currentScript 已为 null）
   var ARTICLE = (document.currentScript && document.currentScript.getAttribute("data-article")) || location.pathname;
 
