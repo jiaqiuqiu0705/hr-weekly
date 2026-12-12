@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>HR 行业观察</title>
+    <link>https://jiaqiuqiu0705.github.io/hr-weekly/</link>
+    <description>每周 HR 行业动态：政策动向、央企与同业实践、数字化与厂商、研究与观点。公开信源精选，AI 辅助编制。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://jiaqiuqiu0705.github.io/hr-weekly/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>第 50 期周报｜HR共享服务第二项国家标准发布；政策端为就业兜底，实践端用AI重排组织阵型</title>
+      <link>https://jiaqiuqiu0705.github.io/hr-weekly/weekly/2026-W50.html</link>
+      <guid isPermaLink="true">https://jiaqiuqiu0705.github.io/hr-weekly/weekly/2026-W50.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+      <description>头条：GB/T 48764-2026《共享经济 企业人力资源共享服务指南》正式发布；另收录字节阿里组织重排、东风AI入职、WEF就业报告等 17 个条目，附从业启示映射表。</description>
+    </item>
+  </channel>
+</rss>

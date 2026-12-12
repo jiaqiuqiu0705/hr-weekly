@@ -1,12 +1,22 @@
-# HR 行业动态周报
+# HR 行业观察
 
-每周精选 HR 行业动态：政策动向、央企与同业实践、数字化与厂商、研究与观点。单文件 HTML，通过 GitHub Pages 托管。
+公开博客：每周 HR 行业动态（周报）与每个工作日的行业日报，公开信源精选、AI 辅助编制、脱敏后发布。
 
-- **最新一期**：<https://jiaqiuqiu0705.github.io/hr-weekly/>
-- 历史存档见 [`archive/`](archive/)
+- **站点**：<https://jiaqiuqiu0705.github.io/hr-weekly/>
+- **订阅**：<https://jiaqiuqiu0705.github.io/hr-weekly/rss.xml>
 
-## 口径
+## 结构
 
-- 监测公开行业信源，编辑精选后按四栏 + 头条 + 启示表编排；
-- 每期一个单文件 HTML（内联样式、无外部依赖、A4 可打印）；
-- 内容由 AI 辅助编制，事实以各条目原文链接为准，不构成投资或决策建议。
+| 路径 | 内容 |
+| --- | --- |
+| `index.html` | 博客首页（文章列表） |
+| `weekly/YYYY-Wnn.html` | 周报各期（每周六出刊） |
+| `daily/YYYY-MM-DD.html` | 日报各期（每个工作日出刊） |
+| `assets/count.js` | 点击计数脚本（PV + 外链事件） |
+| `rss.xml` | RSS 订阅源 |
+
+## 点击统计
+
+- 端点：LeanCloud 国内版免费开发版（REST 直连，前端可见 Key，安全依赖 Class 权限设计）；
+- 模型：追加式日志（`ClickLog`），每次 PV / 外链点击各记一行，聚合在统计读取端完成；
+- 用途：匿名的内容反馈统计，不收集个人身份信息；统计复盘不进入公开内容。
