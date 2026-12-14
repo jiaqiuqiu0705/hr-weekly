@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日报 2026-12-14｜HR 行业观察</title>
+<style>
+  @page { size: A4; margin: 12mm 12mm; }
+
+  :root {
+    --red:      #E60012;
+    --red-bg:   #FDEAE9;
+    --red-line: #EF8D8B;
+    --blue:     #005BAC;
+    --blue-2:   #00A0E9;
+    --ink:      #231815;
+    --gray:     #756B6C;
+    --gray-line:#D2D3D5;
+    --gray-band:#C9C9CB;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { margin: 0; padding: 0; background: #FFFFFF; }
+
+  body {
+    color: var(--ink);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 10pt;
+    line-height: 1.6;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sheet {
+    max-width: 190mm;
+    margin: 0 auto;
+    padding: 10mm 12mm 8mm;
+    background: #FFFFFF;
+  }
+
+  .topbar { height: 4px; background: var(--red); border-radius: 2px; }
+
+  header.masthead { padding: 14px 0 10px; border-bottom: 1px solid var(--gray-line); }
+
+  .kicker {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  }
+  .kicker .brand {
+    font-weight: 700; font-size: 9.5pt; letter-spacing: .18em; color: var(--gray);
+  }
+  .kicker .badges { display: flex; gap: 6px; }
+  .badge {
+    font-size: 8pt; padding: 2px 8px; border-radius: 10px;
+    background: var(--red-bg); border: 1px solid var(--red-line); color: var(--red);
+    white-space: nowrap;
+  }
+
+  h1 {
+    margin: 10px 0 4px;
+    font-family: "汉仪大宋", "STZhongsong", "Songti SC", "SimSun", serif;
+    font-size: 24pt; line-height: 1.25; color: var(--ink); font-weight: 400;
+  }
+  h1 .no { color: var(--red); }
+
+  .issue {
+    font-size: 9pt; color: var(--gray); margin: 0 0 6px;
+  }
+
+  .meta {
+    display: flex; flex-wrap: wrap; gap: 8px 18px;
+    font-size: 8.5pt; color: var(--gray);
+    background: #FFFFFF; border: 1px solid var(--gray-line); border-radius: 6px;
+    padding: 7px 12px; margin-top: 10px;
+  }
+  .meta b { color: var(--ink); font-weight: 600; }
+
+  .lead {
+    margin: 14px 0 0; padding: 10px 14px;
+    border-left: 4px solid var(--red); background: var(--red-bg); border-radius: 0 6px 6px 0;
+    font-size: 10.5pt; line-height: 1.7;
+  }
+  .lead b { color: var(--red); }
+
+  section { margin-top: 22px; }
+
+  .sec-head {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 12px;
+  }
+  .sec-no {
+    width: 26px; height: 26px; border-radius: 6px; flex: none;
+    background: var(--blue); color: #FFFFFF;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12pt; font-weight: 700;
+  }
+  .sec-title {
+    font-family: "汉仪大宋", "STZhongsong", "Songti SC", serif;
+    font-size: 14.5pt; color: var(--ink);
+  }
+  .sec-head .rule { flex: 1; height: 1px; background: var(--gray-line); }
+  .sec-count { font-size: 8.5pt; color: var(--gray); white-space: nowrap; }
+
+  .headline {
+    border: 1px solid var(--red-line); border-top: 4px solid var(--red);
+    background: var(--red-bg); border-radius: 8px;
+    padding: 14px 16px 12px;
+  }
+  .headline .tags { display: flex; gap: 6px; margin-bottom: 8px; }
+  .headline h2 {
+    margin: 0 0 8px; font-size: 13.5pt; line-height: 1.4; color: var(--ink);
+  }
+  .headline p { margin: 0 0 8px; font-size: 10pt; }
+  .sig { margin: 10px 0 4px; padding: 0; list-style: none; }
+  .sig li {
+    display: flex; gap: 8px; padding: 5px 0; font-size: 9.5pt;
+  }
+  .sig .n {
+    flex: none; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--red); color: #FFFFFF; font-size: 8.5pt;
+    display: flex; align-items: center; justify-content: center; margin-top: 2px;
+  }
+
+  .item {
+    border: 1px solid var(--gray-line); border-radius: 8px;
+    padding: 11px 14px 9px; margin-bottom: 10px; background: #FFFFFF;
+  }
+  .item.high { border-left: 3px solid var(--red); }
+  .item h3 { margin: 0 0 5px; font-size: 10.5pt; line-height: 1.55; }
+  .item h3 b { color: var(--blue); }
+  .item p { margin: 0 0 6px; font-size: 9.5pt; color: var(--ink); }
+  .item .src {
+    font-size: 8pt; color: var(--gray); border-top: 1px dashed var(--gray-line);
+    padding-top: 5px;
+  }
+  .item .src a { color: var(--blue); text-decoration: none; border-bottom: 1px dotted var(--blue-2); }
+  .item .flag { color: var(--red); font-weight: 600; }
+
+  table.map {
+    width: 100%; border-collapse: collapse; font-size: 9pt; background: #FFFFFF;
+  }
+  table.map th {
+    background: var(--blue); color: #FFFFFF; font-weight: 600;
+    padding: 7px 10px; text-align: left; border: 1px solid var(--blue);
+  }
+  table.map td {
+    padding: 7px 10px; border: 1px solid var(--gray-line); vertical-align: top;
+  }
+
+  footer.notes {
+    margin-top: 24px; padding-top: 10px; border-top: 2px solid var(--gray-band);
+    font-size: 8.5pt; color: var(--gray); line-height: 1.7;
+  }
+  footer.notes b { color: var(--ink); }
+  footer.notes a { color: var(--blue); }
+
+  @media print {
+    body { font-size: 9.5pt; }
+    .sheet { max-width: none; padding: 0; }
+    .item, .headline, section { break-inside: avoid; }
+    a { color: var(--blue); }
+  }
+  @media screen and (max-width: 720px) {
+    .sheet { padding: 6mm 5mm; }
+    h1 { font-size: 20pt; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="topbar"></div>
+
+  <header class="masthead">
+    <div class="kicker">
+      <span class="brand">HR 行业观察 · 每周精选</span>
+      <span class="badges">
+        <span class="badge">每周精选</span>
+        <span class="badge">AI 辅助编制</span>
+      </span>
+    </div>
+    <h1>HR 行业动态周报 <span class="no">·</span> 2026 年第 50 期</h1>
+    <p class="issue">2026年12月7日 至 12月11日</p>
+    <div class="meta">
+      <span>数据来源 <b>公开行业信源</b></span>
+      <span>监测窗口 <b>12月4日 至 12月11日</b></span>
+      <span>精选 <b>22 条</b>，收录 <b>20 条事件</b>，编为 <b>17 个条目</b></span>
+    </div>
+    <div class="lead">
+      <b>本周一句话：</b>行业最大的事——HR共享服务第二项国家标准正式发布（由中国石化集团共享服务公司牵头编制）；其余动静集中在两处，政策端为就业兜底，实践端用AI重排组织阵型。
+    </div>
+  </header>
+  <h1>行业日报 <span class="no">·</span> 2026 年 12 月 14 日 <span class="no">·</span> 周一</h1>
+  <p class="issue">收录 2 条 · 内容窗口 2026-12-12 至 2026-12-13（北京时间）</p>
+
+  <section>
+    <div class="sec-head">
+      <div class="sec-no">壹</div>
+      <div class="sec-title">企业实践</div>
+      <div class="rule"></div>
+      <div class="sec-count">1 条</div>
+    </div>
+    <div class="item">
+      <h3><b>中油共享发布周度业务快讯，推进共享服务数智化与技能认定落地</b></h3>
+      <p>中油共享发布2026年12月13日周度快讯，集中披露各中心在财务业务承接、自动化建设、技能等级认定和员工服务等场景的工作进展。公司推进人力资源共享业务交流及劳动合同、证明等人事业务电子化，大庆中心报表承接率达到82%，天津业务部为14家企业和3家分支机构提供5项技能等级认定服务，西安中心组织200余名一线员工就地参试。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MzUxNTUwMjQ3Ng==&amp;mid=2247688273&amp;idx=1&amp;sn=98954df8b54d14ff698440b2c510ff4f&amp;chksm=f8ae7941643e9583ad6e72ae99de57f9a1758833d830054f81b6225fae28de34d74217355973&amp;scene=126&amp;sessionid=1797134555#rd">中油共享</a></div>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="sec-no">贰</div>
+      <div class="sec-title">观点</div>
+      <div class="rule"></div>
+      <div class="sec-count">1 条</div>
+    </div>
+    <div class="item">
+      <h3><b>海信总部从1600人减至100人后，事业部放权面临权责匹配考验</b></h3>
+      <p>海信集团经过三年组织调整，将总部人数从1600人减至100人，管理层级基本不超过三层，并提出“事业部主战、能力共建”。调整将更多人员、能力和决策权配置到产业一线，事业部对经营结果负责，总部则转向战略、资源、规则和共性能力建设。文章进一步分析放权后的管理者能力要求，以及HR在组织诊断、关键岗位识别、干部配置和组织效能讨论中的角色变化。</p>
+      <div class="src">原文：<a href="https://mp.weixin.qq.com/s?__biz=MjM5NDM1NzcwMA==&amp;mid=2651339533&amp;idx=2&amp;sn=84d9955cf4936cc7a7364739634a3ccf&amp;chksm=bc594620f892bae504ecd24f4120ba87cc08840cbb422a568604a9af6a83936e4376a1281c35&amp;scene=126&amp;sessionid=1797136354#rd">人力资源杂志</a></div>
+    </div>
+  </section>
+
+  <footer class="notes">
+    <p><b>本期口径说明</b></p>
+    <p>① 本页由内网 HRHOT 日报自动同步生成（2026-12-14 期），条目为 AI 中文摘要，事实以各条目原文链接为准；精选以外的「全部动态」不随公网发布。</p>
+    <p>② 本站为 AI 辅助编制的个人行业观察；内容不构成投资或决策建议。</p>
+  </footer>
+
+</div>
+<script src="../assets/count.js" data-article="daily-2026-12-14" defer></script>
+</body>
+</html>
